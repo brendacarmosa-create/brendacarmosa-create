@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330" role="img" aria-label="Dashboards em Power BI: análise de campanha de marketing e vendas globais, Data Science Academy">
+  <rect x="1" y="1" width="598" height="328" rx="10" fill="#1A0F26" stroke="#3A2350" stroke-width="2"/>
+  <rect x="1" y="1" width="6" height="328" rx="3" fill="#C084FC"/>
+  <path d="M556 30 L568 18 M559 18 L568 18 L568 27" stroke="#C084FC" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <text x="34" y="38" font-family="Fira Code, Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#C084FC">CURSO · DATA SCIENCE ACADEMY</text>
+  <text x="34" y="76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#F8F0FF">Dashboards em Power BI</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#CBB8E0">
+    <text x="34" y="110">Análise de campanha de marketing em 4 páginas:</text>
+    <text x="34" y="132">cliente, comportamento de compra, campanhas e</text>
+    <text x="34" y="154">ponto de venda. Mais um dashboard de vendas globais.</text>
+  </g>
+  <g fill="#C084FC" opacity=".55">
+    <rect x="470" y="178" width="14" height="30" rx="2"/><rect x="490" y="164" width="14" height="44" rx="2"/>
+    <rect x="510" y="188" width="14" height="20" rx="2"/><rect x="530" y="150" width="14" height="58" rx="2"/>
+  </g>
+  <line x1="34" y1="224" x2="566" y2="224" stroke="#3A2350" stroke-width="1.5"/>
+  <text x="34" y="256" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8F0FF">977 clientes analisados · 16% de resposta às campanhas</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#E9D5FF" text-anchor="middle">
+    <rect x="34"  y="276" width="92" height="28" rx="14" fill="none" stroke="#C084FC" stroke-width="1.5"/><text x="80"  y="295">Power BI</text>
+    <rect x="136" y="276" width="116" height="28" rx="14" fill="none" stroke="#C084FC" stroke-width="1.5"/><text x="194" y="295">Power Query</text>
+    <rect x="262" y="276" width="60" height="28" rx="14" fill="none" stroke="#C084FC" stroke-width="1.5"/><text x="292" y="295">DAX</text>
+    <rect x="332" y="276" width="110" height="28" rx="14" fill="none" stroke="#C084FC" stroke-width="1.5"/><text x="387" y="295">Modelagem</text>
+  </g>
+</svg>

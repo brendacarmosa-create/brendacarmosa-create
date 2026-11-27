@@ -7,7 +7,7 @@
 **Técnica em Informática** · Estudante de **Ciências Econômicas** e de **Inteligência de Mercado e Análise de Dados** · **CPA-20 (ANBIMA)**<br>
 📍 São Luís, MA
 
-Trabalho com conciliação financeira, análise de dados e automação de processos, usando SQL, Snowflake, VBA e VBS, com a IA como apoio no desenvolvimento. Uno tecnologia e conhecimento de negócio para encontrar melhorias, estruturar regras e validar resultados.
+Trabalho com conciliação financeira, análise de dados e automação de processos, usando SQL, Snowflake, VBA, VBS e Power BI, com a IA como apoio no desenvolvimento. Uno tecnologia e conhecimento de negócio para encontrar melhorias, estruturar regras e validar resultados.
 
 <a href="https://www.linkedin.com/in/brenda-carmosa-30208b361/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-C084FC?style=for-the-badge&logo=linkedin&logoColor=0E0716&labelColor=E9D5FF"/></a>
 <a href="https://brendacarmosa-create.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Acessar-C084FC?style=for-the-badge&logo=githubpages&logoColor=0E0716&labelColor=E9D5FF"/></a>
@@ -31,10 +31,13 @@ Trabalho com conciliação financeira, análise de dados e automação de proces
 </p>
 <p align="center">
   <a href="https://github.com/brendacarmosa-create/projeto_real_PROJECAO_PIRAMIDE_ETARIA_S-O_LUIS_MA"><img src="card-saoluis-v2.svg" width="49%" alt="Projeção da pirâmide etária de São Luís com dados do IBGE e DATASUS"/></a>
+  <a href="https://brendacarmosa-create.github.io/#power-bi"><img src="card-powerbi.svg" width="49%" alt="Dashboards em Power BI: campanha de marketing e vendas globais"/></a>
+</p>
+<p align="center">
   <a href="https://brendacarmosa-create.github.io"><img src="card-portfolio.svg" width="49%" alt="Portfólio"/></a>
 </p>
 
-<sub>Os projetos do estágio têm código, dados e regras internas confidenciais. A demonstração do Concilia+ no portfólio usa dados fictícios.</sub>
+<sub>Os projetos do estágio têm código, dados e regras internas confidenciais. A demonstração do Concilia+ no portfólio usa dados fictícios, e os dashboards de Power BI usam as bases fornecidas pelo curso da Data Science Academy.</sub>
 
 ## 🧰 Conhecimentos
 

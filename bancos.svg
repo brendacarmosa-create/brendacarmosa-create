@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Bancos relacionais com SQL e não relacionais com JSON, e onde usei cada um">
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="1" y="1" width="590" height="248" rx="10" fill="#1A0F26" stroke="#3A2350" stroke-width="2"/>
+    <rect x="1" y="1" width="6" height="248" rx="3" fill="#C084FC"/>
+    <text x="34" y="40" font-family="Fira Code, Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#C084FC">RELACIONAL · SQL</text>
+    <text x="34" y="76" font-size="22" font-weight="700" fill="#F8F0FF">Tabelas, linhas e colunas</text>
+    <g font-size="15" fill="#CBB8E0">
+      <text x="34" y="114"><tspan font-weight="700" fill="#E9D5FF">Snowflake</tspan> · consultas no dia a dia do estágio</text>
+      <text x="34" y="144"><tspan font-weight="700" fill="#E9D5FF">PostgreSQL</tspan> · modelo estrela, DDL e DML na faculdade</text>
+      <text x="34" y="174"><tspan font-weight="700" fill="#E9D5FF">SQLite</tspan> · prática de consultas e projeto de vendas</text>
+    </g>
+    <text x="34" y="220" font-size="14" font-weight="700" fill="#F8F0FF">JOINs · agregações · chaves primárias e estrangeiras</text>
+
+    <rect x="609" y="1" width="590" height="248" rx="10" fill="#1A0F26" stroke="#3A2350" stroke-width="2"/>
+    <rect x="609" y="1" width="6" height="248" rx="3" fill="#F472B6"/>
+    <text x="642" y="40" font-family="Fira Code, Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#F472B6">NÃO RELACIONAL · JSON</text>
+    <text x="642" y="76" font-size="22" font-weight="700" fill="#F8F0FF">Documentos com chave e valor</text>
+    <g font-size="15" fill="#CBB8E0">
+      <text x="642" y="114"><tspan font-weight="700" fill="#E9D5FF">MongoDB</tspan> · CRUD com coleções e documentos</text>
+      <text x="642" y="144"><tspan font-weight="700" fill="#E9D5FF">MongoDB Atlas</tspan> · banco de dados em nuvem</text>
+      <text x="642" y="174">Cada venda vira um documento, com itens e pagamento</text>
+    </g>
+    <text x="642" y="220" font-size="14" font-weight="700" fill="#F8F0FF">find · insert · update · delete · documentos aninhados</text>
+  </g>
+</svg>
