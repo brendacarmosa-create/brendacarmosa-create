@@ -2,12 +2,12 @@
 
 <img src="banner.svg" width="100%" alt="Brenda Carmosa · Automação · Finanças · Dados"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=C084FC&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+a+Brenda!;Automa%C3%A7%C3%A3o+de+processos+financeiros;Resultado+medido%3A+44h+%E2%86%92+2%2C6h+por+m%C3%AAs;Explorando+IA+e+agentes+inteligentes" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=C084FC&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+a+Brenda!;Automa%C3%A7%C3%A3o+de+processos+financeiros;Rob%C3%B4+no+SAP%3A+2+h+%E2%86%92+7+min+por+dia;Concilia%C3%A7%C3%A3o+BB%3A+3+h+%E2%86%92+1h30+por+dia" />
 
 **Técnica em Informática** · Estudante de **Ciências Econômicas** e de **Inteligência de Mercado e Análise de Dados** · **CPA-20 (ANBIMA)**<br>
 📍 São Luís, MA
 
-Trabalho com conciliação financeira, análise de dados e automação de processos, usando SQL, Snowflake, VBA, VBS e Power BI, com a IA como apoio no desenvolvimento. Uno tecnologia e conhecimento de negócio para encontrar melhorias, estruturar regras e validar resultados.
+Busco estágio em **dados**, **análise financeira** e **automação de processos**. Entendo a regra financeira do processo, automatizo o que se repete e meço o ganho, com SQL, Snowflake, VBA, VBS, Power BI e Power Automate, e a IA como apoio no código.
 
 <a href="https://www.linkedin.com/in/brenda-carmosa-30208b361/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-C084FC?style=for-the-badge&logo=linkedin&logoColor=0E0716&labelColor=E9D5FF"/></a>
 <a href="https://brendacarmosa-create.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Acessar-C084FC?style=for-the-badge&logo=githubpages&logoColor=0E0716&labelColor=E9D5FF"/></a>
@@ -15,29 +15,38 @@ Trabalho com conciliação financeira, análise de dados e automação de proces
 
 <br><br>
 
-<img src="resultados.svg" width="100%" alt="Robô de reclassificação no SAP ECC: −94% de tempo, de 44h para 2,6h por mês, nas 7 distribuidoras sob nossa responsabilidade na conciliação contábil e na reclassificação no SAP ECC (F-51)"/>
+<img src="resultados-v2.svg" width="100%" alt="Resultados: robô de reclassificação no SAP de 2 h para 7 min por dia (−94%), conciliação diária do Banco do Brasil de 3 h para 1h30 por dia (−50%), 7 distribuidoras no escopo da equipe"/>
 
 </div>
 
-## ⚡ Projetos
+## ⚡ Projetos reais · Arrecadação (Grupo Equatorial)
 
 <p align="center">
-  <a href="https://brendacarmosa-create.github.io"><img src="card-robo-v2.svg" width="49%" alt="Robô de reclassificação no SAP"/></a>
-  <a href="https://brendacarmosa-create.github.io"><img src="card-concilia-v2.svg" width="49%" alt="Portal Concilia+"/></a>
+  <a href="https://brendacarmosa-create.github.io/#projetos"><img src="card-robo-v3.svg" width="49%" alt="Robô de reclassificação no SAP: 2 h para 7 min por dia"/></a>
+  <a href="https://github.com/brendacarmosa-create/conciliacao-diaria-demo"><img src="card-conciliacao-bb.svg" width="49%" alt="Conciliação diária do Banco do Brasil: 3 h para 1h30 por dia"/></a>
 </p>
 <p align="center">
-  <a href="https://brendacarmosa-create.github.io"><img src="card-macro-v2.svg" width="49%" alt="Macro VBA: BB e Cartão"/></a>
+  <a href="https://brendacarmosa-create.github.io/concilia.html"><img src="card-concilia-v3.svg" width="49%" alt="Portal Concilia+"/></a>
+  <a href="https://brendacarmosa-create.github.io"><img src="card-portfolio-v2.svg" width="49%" alt="Portfólio"/></a>
+</p>
+
+| Projeto | Problema | Resultado | Ver |
+|---|---|---|---|
+| 🤖 **Robô de reclassificação no SAP** | Créditos das NTs reclassificados à mão, conta por conta, todo dia | **2 h → 7 min por dia (−94%)**, texto e data padronizados, 7 distribuidoras | [Portfólio](https://brendacarmosa-create.github.io/#projetos) |
+| 🏦 **Conciliação diária · Banco do Brasil** | FBL3N exportada empresa por empresa e células marcadas à mão | **3 h → 1h30 por dia**: o que bate sai conciliado, sobra só a diferença | [Demo guiada](https://brendacarmosa-create.github.io/conciliacao.html) · [Código](https://github.com/brendacarmosa-create/conciliacao-diaria-demo) |
+| 📊 **Concilia+** | Aderência das contas contra a meta em planilhas separadas | Uma visão por distribuidora e competência que mostra **onde agir primeiro** | [Demo guiada](https://brendacarmosa-create.github.io/concilia.html) |
+
+## 🧪 Outros projetos
+
+<p align="center">
   <a href="https://github.com/brendacarmosa-create/agenteIA_Essenza"><img src="card-essenza.svg" width="49%" alt="Assistente Essenza"/></a>
+  <a href="https://github.com/brendacarmosa-create/projeto_real_PROJECAO_PIRAMIDE_ETARIA_S-O_LUIS_MA"><img src="card-saoluis-v3.svg" width="49%" alt="Estimativa da população de São Luís em 2025"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/brendacarmosa-create/projeto_real_PROJECAO_PIRAMIDE_ETARIA_S-O_LUIS_MA"><img src="card-saoluis-v2.svg" width="49%" alt="Projeção da pirâmide etária de São Luís com dados do IBGE e DATASUS"/></a>
-  <a href="https://brendacarmosa-create.github.io/#power-bi"><img src="card-powerbi.svg" width="49%" alt="Dashboards em Power BI: campanha de marketing e vendas globais"/></a>
-</p>
-<p align="center">
-  <a href="https://brendacarmosa-create.github.io"><img src="card-portfolio.svg" width="49%" alt="Portfólio"/></a>
+  <a href="https://brendacarmosa-create.github.io/#outros"><img src="card-powerbi.svg" width="49%" alt="Dashboards em Power BI"/></a>
 </p>
 
-<sub>Os projetos do estágio têm código, dados e regras internas confidenciais. A demonstração do Concilia+ no portfólio usa dados fictícios, e os dashboards de Power BI usam as bases fornecidas pelo curso da Data Science Academy.</sub>
+<sub>Os projetos do estágio têm código, dados e regras internas confidenciais. As demos no portfólio usam <b>dados 100% fictícios</b> e regras genéricas, só para ilustrar a lógica, e são apresentadas por um robô que mostra cada etapa. Os dashboards de Power BI usam as bases do curso da Data Science Academy.</sub>
 
 ## 🧰 Conhecimentos
 
@@ -51,7 +60,7 @@ Trabalho com conciliação financeira, análise de dados e automação de proces
 <summary><b>💰 Base financeira</b></summary>
 <br>
 
-- **Arrecadação (Grupo Equatorial Energia):** conciliação contábil e financeira das NTs, reclassificações e compensações no SAP ECC e análise de créditos bancários (código de barras, débito automático, Pix, cartão e boletos).
+- **Arrecadação (Grupo Equatorial Energia):** conciliação contábil e financeira das NTs, reclassificações e compensações no SAP (ECC e HANA) e análise de créditos bancários (código de barras, débito automático, Pix, cartão e boletos).
 - **Controladoria (Grupo Negreiros):** fluxo de caixa projetado, projeção de receita e cenários.
 - **Gestão financeira (Centro Administrativo DNT):** fluxo de caixa diário, conciliação de cartões e contas a pagar de 8 clínicas da rede.
 - **CPA-20 e Economia:** mercado financeiro, renda fixa e variável, macroeconomia e análise de empresas.

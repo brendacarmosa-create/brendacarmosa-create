@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330">
+<rect x="1" y="1" width="598" height="328" rx="18" fill="#1A0F26" stroke="#3A2350" stroke-width="2"/>
+<rect x="1" y="1" width="6" height="328" rx="3" fill="#C084FC"/>
+<text x="34" y="46" font-family="IBM Plex Mono, Consolas, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C084FC">SITE</text>
+<text x="34" y="88" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#F8F0FF">Portfólio</text>
+<text x="34" y="124" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBB8E0">Projetos com problema, solução e resultado, e as</text>
+<text x="34" y="148" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBB8E0">demos com dados fictícios apresentadas por um robô.</text>
+<text x="34" y="172" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBB8E0">Tudo reunido em um só lugar.</text>
+<line x1="34" y1="226" x2="566" y2="226" stroke="#3A2350"/>
+<text x="34" y="254" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E9D5FF">brendacarmosa-create.github.io</text>
+<rect x="34" y="276" width="62" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="65" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">HTML</text>
+<rect x="104" y="276" width="53" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="130" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">CSS</text>
+<rect x="165" y="276" width="114" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="222" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">JavaScript</text>
+<rect x="287" y="276" width="131" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="352" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">GitHub Pages</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330">
+<rect x="1" y="1" width="598" height="328" rx="18" fill="#1A0F26" stroke="#3A2350" stroke-width="2"/>
+<rect x="1" y="1" width="6" height="328" rx="3" fill="#A78BFA"/>
+<text x="34" y="46" font-family="IBM Plex Mono, Consolas, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#A78BFA">PROJETO PESSOAL · DADOS PÚBLICOS</text>
+<text x="34" y="88" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#F8F0FF">População de São Luís em 2025</text>
+<text x="34" y="124" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBB8E0">Estimativa com o Censo 2022 (API do IBGE) e os</text>
+<text x="34" y="148" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBB8E0">nascimentos e óbitos do DATASUS. Não considera</text>
+<text x="34" y="172" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBB8E0">migração; dados recentes ainda incompletos.</text>
+<line x1="34" y1="226" x2="566" y2="226" stroke="#3A2350"/>
+<text x="34" y="254" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E9D5FF">Nascimentos −13% em 3 anos  ·  população envelhecendo</text>
+<rect x="34" y="276" width="79" height="30" rx="15" fill="#2A1240" stroke="#A78BFA" stroke-opacity="0.45"/>
+<text x="74" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">Python</text>
+<rect x="121" y="276" width="79" height="30" rx="15" fill="#2A1240" stroke="#A78BFA" stroke-opacity="0.45"/>
+<text x="160" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">Pandas</text>
+<rect x="208" y="276" width="96" height="30" rx="15" fill="#2A1240" stroke="#A78BFA" stroke-opacity="0.45"/>
+<text x="256" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">API IBGE</text>
+<rect x="312" y="276" width="88" height="30" rx="15" fill="#2A1240" stroke="#A78BFA" stroke-opacity="0.45"/>
+<text x="356" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">DATASUS</text>
+</svg>

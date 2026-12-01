@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330">
+<rect x="1" y="1" width="598" height="328" rx="18" fill="#1A0F26" stroke="#3A2350" stroke-width="2"/>
+<rect x="1" y="1" width="6" height="328" rx="3" fill="#C084FC"/>
+<text x="34" y="46" font-family="IBM Plex Mono, Consolas, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C084FC">PROJETO REAL · EQUATORIAL</text>
+<text x="34" y="88" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#F8F0FF">Robô de reclassificação no SAP</text>
+<text x="34" y="124" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBB8E0">Lê a base do Snowflake, consulta a planilha de regras</text>
+<text x="34" y="148" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBB8E0">e reclassifica os créditos das NTs no SAP em segundos.</text>
+<text x="34" y="172" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBB8E0">Nasceu no SAP ECC e já roda no SAP HANA.</text>
+<line x1="34" y1="226" x2="566" y2="226" stroke="#3A2350"/>
+<text x="34" y="254" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E9D5FF">2 h → 7 min por dia  ·  −94% de tempo</text>
+<rect x="34" y="276" width="53" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="60" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">SQL</text>
+<rect x="95" y="276" width="105" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="148" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">Snowflake</text>
+<rect x="208" y="276" width="53" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="234" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">VBS</text>
+<rect x="269" y="276" width="88" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="313" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">SAP ECC</text>
+<rect x="365" y="276" width="96" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="413" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">SAP HANA</text>
+</svg>
