@@ -44,10 +44,7 @@ Busco estágio em **dados**, **análise financeira** e **automação de processo
   <a href="https://github.com/brendacarmosa-create/projeto_real_ESTIMATIVA_PIRAMIDE_ETARIA_S-O_LUIS_MA"><img src="card-saoluis-v3.svg" width="49%" alt="Estimativa da população de São Luís em 2025"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/brendacarmosa-create/robo-concessionaria-n8n"><img src="card-robo-n8n.svg" width="49%" alt="Robô de atendimento no WhatsApp com n8n"/></a>
   <a href="https://github.com/brendacarmosa-create/Analise-indicador-vendas-eletro-python"><img src="card-vendas.svg" width="49%" alt="Análise de vendas em Python"/></a>
-</p>
-<p align="center">
   <a href="https://brendacarmosa-create.github.io/#outros"><img src="card-powerbi.svg" width="49%" alt="Dashboards em Power BI"/></a>
 </p>
 
