@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330">
+<rect x="1" y="1" width="598" height="328" rx="18" fill="#1A0F26" stroke="#3A2350" stroke-width="2"/>
+<rect x="1" y="1" width="6" height="328" rx="3" fill="#C084FC"/>
+<text x="34" y="46" font-family="IBM Plex Mono, Consolas, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C084FC">PROJETO REAL · EQUATORIAL · NOVO</text>
+<text x="34" y="88" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F8F0FF">Portal de Conciliação Automática de NT</text>
+<text x="34" y="124" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBB8E0">Robô em VBS salva as bases do SAP na pasta de rede com</text>
+<text x="34" y="148" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBB8E0">um clique; o portal aplica o float, mostra as diferenças e</text>
+<text x="34" y="172" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBB8E0">entrega o que zerou para compensar em massa na F-13.</text>
+<line x1="34" y1="226" x2="566" y2="226" stroke="#3A2350"/>
+<text x="34" y="254" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#E9D5FF">≈70% menos tempo  ·  mais de 212 contas de NT</text>
+<rect x="34" y="276" width="70" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="69" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">VBS</text>
+<rect x="112" y="276" width="118" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="171" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">SAP · F-13</text>
+<rect x="238" y="276" width="104" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="290" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">Snowflake</text>
+<rect x="350" y="276" width="110" height="30" rx="15" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/>
+<text x="405" y="296" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E9D5FF">JavaScript</text>
+</svg>
