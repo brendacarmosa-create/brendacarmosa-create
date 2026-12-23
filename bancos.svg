@@ -1,25 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Bancos relacionais com SQL e não relacionais com JSON, e onde usei cada um">
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <rect x="1" y="1" width="590" height="248" rx="10" fill="#1A0F26" stroke="#3A2350" stroke-width="2"/>
-    <rect x="1" y="1" width="6" height="248" rx="3" fill="#C084FC"/>
-    <text x="34" y="40" font-family="Fira Code, Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#C084FC">RELACIONAL · SQL</text>
-    <text x="34" y="76" font-size="22" font-weight="700" fill="#F8F0FF">Tabelas, linhas e colunas</text>
-    <g font-size="15" fill="#CBB8E0">
-      <text x="34" y="114"><tspan font-weight="700" fill="#E9D5FF">Snowflake</tspan> · consultas no dia a dia do estágio</text>
-      <text x="34" y="144"><tspan font-weight="700" fill="#E9D5FF">PostgreSQL</tspan> · modelo estrela, DDL e DML na faculdade</text>
-      <text x="34" y="174"><tspan font-weight="700" fill="#E9D5FF">SQLite</tspan> · prática de consultas e projeto de vendas</text>
-    </g>
-    <text x="34" y="220" font-size="14" font-weight="700" fill="#F8F0FF">JOINs · agregações · chaves primárias e estrangeiras</text>
-
-    <rect x="609" y="1" width="590" height="248" rx="10" fill="#1A0F26" stroke="#3A2350" stroke-width="2"/>
-    <rect x="609" y="1" width="6" height="248" rx="3" fill="#F472B6"/>
-    <text x="642" y="40" font-family="Fira Code, Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#F472B6">NÃO RELACIONAL · JSON</text>
-    <text x="642" y="76" font-size="22" font-weight="700" fill="#F8F0FF">Documentos com chave e valor</text>
-    <g font-size="15" fill="#CBB8E0">
-      <text x="642" y="114"><tspan font-weight="700" fill="#E9D5FF">MongoDB</tspan> · CRUD com coleções e documentos</text>
-      <text x="642" y="144"><tspan font-weight="700" fill="#E9D5FF">MongoDB Atlas</tspan> · banco de dados em nuvem</text>
-      <text x="642" y="174">Cada venda vira um documento, com itens e pagamento</text>
-    </g>
-    <text x="642" y="220" font-size="14" font-weight="700" fill="#F8F0FF">find · insert · update · delete · documentos aninhados</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="SQL no trabalho e nos projetos (Snowflake, PostgreSQL, SQLite) e NoSQL com MongoDB e MongoDB Atlas">
+<rect x="1" y="1" width="590" height="278" rx="18" fill="#1A0F26" stroke="#3A2350" stroke-width="2"/>
+<rect x="1" y="1" width="6" height="278" rx="3" fill="#C084FC"/>
+<text x="34" y="42" font-family="IBM Plex Mono, Consolas, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C084FC">SQL · USO NO TRABALHO E NOS PROJETOS</text>
+<text x="34" y="80" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#F8F0FF">SQL que vira automação</text>
+<text x="34" y="118" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#CBB8E0"><tspan font-weight="700" fill="#E9D5FF">Snowflake</tspan> · consultas que alimentam o robô VBS e a conciliação</text>
+<text x="34" y="148" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#CBB8E0"><tspan font-weight="700" fill="#E9D5FF">PostgreSQL</tspan> · modelagem em estrela, DDL e DML (faculdade)</text>
+<text x="34" y="178" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#CBB8E0"><tspan font-weight="700" fill="#E9D5FF">SQLite</tspan> · banco de 10 mil vendas analisado em Python</text>
+<line x1="34" y1="202" x2="558" y2="202" stroke="#3A2350"/>
+<rect x="34" y="226" width="56" height="28" rx="14" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/><text x="62" y="245" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9D5FF">JOIN</text>
+<rect x="98" y="226" width="86" height="28" rx="14" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/><text x="141" y="245" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9D5FF">GROUP BY</text>
+<rect x="192" y="226" width="64" height="28" rx="14" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/><text x="224" y="245" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9D5FF">UNION</text>
+<rect x="264" y="226" width="94" height="28" rx="14" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/><text x="311" y="245" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9D5FF">CASE WHEN</text>
+<rect x="366" y="226" width="117" height="28" rx="14" fill="#2A1240" stroke="#C084FC" stroke-opacity="0.45"/><text x="424" y="245" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9D5FF">chaves PK/FK</text>
+<rect x="609" y="1" width="590" height="278" rx="18" fill="#1A0F26" stroke="#3A2350" stroke-width="2"/>
+<rect x="609" y="1" width="6" height="278" rx="3" fill="#F472B6"/>
+<text x="642" y="42" font-family="IBM Plex Mono, Consolas, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#F472B6">NOSQL · DOCUMENTOS JSON</text>
+<text x="642" y="80" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#F8F0FF">MongoDB na prática</text>
+<text x="642" y="118" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#CBB8E0"><tspan font-weight="700" fill="#E9D5FF">MongoDB</tspan> · CRUD com coleções e documentos aninhados</text>
+<text x="642" y="148" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#CBB8E0"><tspan font-weight="700" fill="#E9D5FF">MongoDB Atlas</tspan> · banco em nuvem do projeto Biblioteca</text>
+<text x="642" y="178" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" fill="#CBB8E0"><tspan font-weight="700" fill="#E9D5FF">Modelagem</tspan> · quando usar documento em vez de tabela</text>
+<line x1="642" y1="202" x2="1166" y2="202" stroke="#3A2350"/>
+<rect x="642" y="226" width="56" height="28" rx="14" fill="#2A1240" stroke="#F472B6" stroke-opacity="0.45"/><text x="670" y="245" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9D5FF">find</text>
+<rect x="706" y="226" width="94" height="28" rx="14" fill="#2A1240" stroke="#F472B6" stroke-opacity="0.45"/><text x="753" y="245" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9D5FF">insertOne</text>
+<rect x="808" y="226" width="102" height="28" rx="14" fill="#2A1240" stroke="#F472B6" stroke-opacity="0.45"/><text x="859" y="245" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9D5FF">insertMany</text>
+<rect x="918" y="226" width="94" height="28" rx="14" fill="#2A1240" stroke="#F472B6" stroke-opacity="0.45"/><text x="965" y="245" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9D5FF">updateOne</text>
+<rect x="1020" y="226" width="94" height="28" rx="14" fill="#2A1240" stroke="#F472B6" stroke-opacity="0.45"/><text x="1067" y="245" text-anchor="middle" font-family="Archivo, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E9D5FF">deleteOne</text>
 </svg>
